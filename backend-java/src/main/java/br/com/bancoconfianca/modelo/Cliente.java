@@ -1,5 +1,6 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.modelo;
 
+import br.com.bancoconfianca.utilitario.GeradorNumeroCartao;
 import java.time.LocalDate;
 
 public class Cliente {

@@ -1,4 +1,4 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.validacao;
 
 public class ValidadorCpf {
 

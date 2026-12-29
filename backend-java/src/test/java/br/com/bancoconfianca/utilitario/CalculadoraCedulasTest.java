@@ -1,4 +1,4 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.utilitario;
 
 import org.junit.jupiter.api.Test;
 import java.util.Map;

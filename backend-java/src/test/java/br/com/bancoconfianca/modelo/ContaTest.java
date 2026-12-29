@@ -1,4 +1,4 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.modelo;
 
 import org.junit.jupiter.api.Test;
 

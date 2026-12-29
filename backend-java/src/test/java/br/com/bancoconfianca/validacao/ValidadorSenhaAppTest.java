@@ -1,4 +1,4 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.validacao;
 
 import org.junit.jupiter.api.Test;
 

@@ -1,4 +1,4 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.validacao;
 
 public class ValidadorSenhaApp {
     // Recebe a senha do app e a senha do cartão; devolve true se a senha do app cumprir todas as regras

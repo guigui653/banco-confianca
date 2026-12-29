@@ -1,4 +1,4 @@
-package br.com.bancoconfianca;
+package br.com.bancoconfianca.utilitario;
 
 import java.util.Random;
 
