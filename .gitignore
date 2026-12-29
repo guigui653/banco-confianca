@@ -5,6 +5,9 @@
 # Maven
 target/
 
+# Variáveis de ambiente locais
+.env
+
 # Sistema operacional
 .DS_Store
 Thumbs.db

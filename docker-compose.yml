@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16
+    # Nome único do container (não conflita com outros projetos)
+    container_name: banco-confianca-db
+    environment:
+      # Nome do banco, usuário e senha criados automaticamente
+      POSTGRES_DB: bancoconfianca
+      POSTGRES_USER: bancoconfianca
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    ports:
+      # Porta 5433 no seu Windows -> porta 5432 dentro do container
+      # Assim NÃO dá conflito se seu projeto pessoal já usar a porta 5432!
+      - "5433:5432"
+    volumes:
+      # Volume com nome próprio para os dados deste banco ficarem 100% separados
+      - banco-confianca-data:/var/lib/postgresql/data
+
+volumes:
+  banco-confianca-data:
